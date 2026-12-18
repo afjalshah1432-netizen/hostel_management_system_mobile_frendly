@@ -1,6 +1,6 @@
 
 import Sidebar from '../component/Sidebar'
-import TopBar from '../component/TopBar'
+import TopBar from "../component/Topbar";
 import student1 from "../images/student1.jpg"
 import fees1 from "../images/fees (2).jpg"
 import due from "../images/due.jpg";
